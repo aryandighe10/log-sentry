@@ -1,0 +1,29 @@
+198.51.100.10 - - [12/Oct/2026:09:00:10 +0000] "GET / HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.11 - - [12/Oct/2026:09:01:10 +0000] "GET /products HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.12 - - [12/Oct/2026:09:02:10 +0000] "POST /login HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.10 - - [12/Oct/2026:09:03:10 +0000] "GET /static/app.css HTTP/1.1" 304 512 "-" "Mozilla/5.0"
+198.51.100.10 - - [12/Oct/2026:09:04:10 +0000] "GET / HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.11 - - [12/Oct/2026:09:05:10 +0000] "GET /products HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.12 - - [12/Oct/2026:09:06:10 +0000] "POST /login HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.10 - - [12/Oct/2026:09:07:10 +0000] "GET /static/app.css HTTP/1.1" 304 512 "-" "Mozilla/5.0"
+198.51.100.10 - - [12/Oct/2026:09:08:10 +0000] "GET / HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.11 - - [12/Oct/2026:09:09:10 +0000] "GET /products HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.12 - - [12/Oct/2026:09:10:10 +0000] "POST /login HTTP/1.1" 200 512 "-" "Mozilla/5.0"
+198.51.100.10 - - [12/Oct/2026:09:11:10 +0000] "GET /static/app.css HTTP/1.1" 304 512 "-" "Mozilla/5.0"
+203.0.113.45 - - [12/Oct/2026:09:30:00 +0000] "GET /wp-admin/0 HTTP/1.1" 403 199 "-" "python-requests/2.31"
+203.0.113.45 - - [12/Oct/2026:09:30:15 +0000] "GET /wp-admin/1 HTTP/1.1" 401 199 "-" "python-requests/2.31"
+203.0.113.45 - - [12/Oct/2026:09:30:30 +0000] "GET /wp-admin/2 HTTP/1.1" 403 199 "-" "python-requests/2.31"
+203.0.113.45 - - [12/Oct/2026:09:30:45 +0000] "GET /wp-admin/3 HTTP/1.1" 401 199 "-" "python-requests/2.31"
+203.0.113.45 - - [12/Oct/2026:09:31:00 +0000] "GET /wp-admin/4 HTTP/1.1" 403 199 "-" "python-requests/2.31"
+203.0.113.45 - - [12/Oct/2026:09:31:15 +0000] "GET /wp-admin/5 HTTP/1.1" 401 199 "-" "python-requests/2.31"
+203.0.113.45 - - [12/Oct/2026:09:31:30 +0000] "GET /wp-admin/6 HTTP/1.1" 403 199 "-" "python-requests/2.31"
+203.0.113.45 - - [12/Oct/2026:09:31:45 +0000] "GET /wp-admin/7 HTTP/1.1" 401 199 "-" "python-requests/2.31"
+203.0.113.45 - - [12/Oct/2026:09:32:00 +0000] "GET /wp-admin/8 HTTP/1.1" 403 199 "-" "python-requests/2.31"
+203.0.113.45 - - [12/Oct/2026:09:32:15 +0000] "GET /wp-admin/9 HTTP/1.1" 401 199 "-" "python-requests/2.31"
+Oct 12 09:40:00 web1 sshd[2201]: Failed password for invalid user admin from 203.0.113.99 port 4022 ssh2
+Oct 12 09:40:10 web1 sshd[2201]: Failed password for invalid user admin from 203.0.113.99 port 4122 ssh2
+Oct 12 09:40:20 web1 sshd[2201]: Failed password for invalid user admin from 203.0.113.99 port 4222 ssh2
+Oct 12 09:40:30 web1 sshd[2201]: Failed password for invalid user admin from 203.0.113.99 port 4322 ssh2
+Oct 12 09:40:40 web1 sshd[2201]: Failed password for invalid user admin from 203.0.113.99 port 4422 ssh2
+Oct 12 09:40:50 web1 sshd[2201]: Failed password for invalid user admin from 203.0.113.99 port 4522 ssh2
+this line is not a valid log entry
